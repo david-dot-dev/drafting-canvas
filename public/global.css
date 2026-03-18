@@ -1,0 +1,154 @@
+/* Dark theme */
+:root {
+	--radius: 6px;
+	--gap: 4px;
+	--nav-height: 40px;
+	--nav: #202021;
+	--accent: #47a2ff;
+
+	--toolbar: #1b1b1d;
+	--panel: #222222;
+	--title: #ffffff;
+	--text: #ffffff;
+	--icon: #f1f1f1;
+	--border: #42414d;
+	--hover: #34343a;
+	--selected: #3a3943;
+	--invalid: #6f3939;
+	--shadow: none;
+	--background: #181717;
+	--checker-color-1: #2d2d2d;
+	--checker-color-2: #1a1a1a;
+}
+
+/* Light Theme */
+:root.light {
+	--toolbar: #e7e7e7;
+	--panel: #f4f4f4;
+	--title: #000000;
+	--text: #070707;
+	--icon: #353535;
+	--border: #858585;
+	--hover: #b5b5b5;
+	--selected: #c5c5c5;
+	--invalid: #ce7676;
+	--shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.5);
+	--background: rgb(255, 255, 255);
+	--checker-color-1: white;
+	--checker-color-2: lightgrey;
+}
+
+html,
+body {
+	padding: 0;
+	margin: 0;
+	height: 100vh;
+	font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
+	background: var(--background);
+	overflow: hidden;
+	font-weight: 200;
+}
+
+a {
+	color: var(--text);
+	text-decoration: none;
+}
+
+button {
+	border: none;
+	border-radius: var(--radius);
+	background: var(--hover);
+}
+::-webkit-scrollbar {
+	width: 6px;
+	height: 5px;
+}
+::-webkit-scrollbar-thumb {
+	border-radius: 7px;
+	background: grey;
+}
+::-webkit-scrollbar-track {
+	background: var(--panel);
+}
+
+.checkers {
+	--checker-size: 8px;
+	--checker-gradient: linear-gradient(45deg, var(--checker-color-1) 25%, transparent 0%, transparent 75%, var(--checker-color-1) 75%);
+	background: var(--checker-color-2);
+	background-image: var(--checker-gradient), var(--checker-gradient);
+	background-position: 0 0, var(--checker-size) var(--checker-size);
+	background-size: calc(var(--checker-size) * 2) calc(var(--checker-size) * 2);
+}
+
+.property-container {
+	padding: 10px 0;
+	background: var(--panel);
+	border-radius: var(--radius);
+}
+.property-heading {
+	display: grid;
+	grid-template-columns: 1fr 30px;
+	padding: 0 10px 5px 10px;
+	gap: 5px;
+}
+h4 {
+	cursor: default;
+	margin: 0;
+	padding: 5px 0;
+	font-weight: 300;
+	color: var(--text);
+}
+
+.checker-background {
+	margin: auto;
+	width: 1.5em;
+	height: 1.5em;
+	background: lightgrey;
+	background-image: linear-gradient(45deg, white 25%, transparent 0%, transparent 75%, white 75%), linear-gradient(45deg, white 25%, transparent 0%, transparent 75%, white 75%);
+	background-position: 0 0, 0.3em 0.3em;
+	background-size: calc(0.3em * 2) calc(0.3em * 2);
+}
+
+.properties {
+	display: grid;
+	gap: 8px;
+	height: min-content;
+	width: fit-content;
+	width: 100%;
+	box-sizing: border-box;
+	padding: 0 10px;
+	overflow: hidden;
+
+	width: 100%;
+	box-sizing: border-box;
+	padding: 0 10px;
+	overflow: hidden;
+}
+
+.property-color {
+	position: absolute;
+	width: 1.5em;
+	height: 1.5em;
+	box-shadow: var(--text) 0px 0px 2px -1px;
+	transition: none;
+}
+.property-row {
+	padding: 0 10px 0 5px;
+	display: grid;
+	grid-template-columns: min-content max-content 1fr 30px 30px;
+	gap: 5px;
+	line-height: 28px;
+}
+.property-minus {
+	width: 100%;
+	height: 100%;
+	margin: auto;
+	border-radius: 6px;
+}
+.property-minus svg {
+	height: 100%;
+	width: 100%;
+}
+.property-minus:hover {
+	background: var(--hover);
+}
