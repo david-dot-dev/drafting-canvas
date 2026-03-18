@@ -11,7 +11,7 @@ Try it out [draftingcanvas.com](https://www.draftingcanvas.com/)
 Clone the repo
 
 ```console
-git clone https://github.com/DavidIreland1/drafting-canvas.git
+git clone https://github.com/david-dot-dev/drafting-canvas.git
 ```
 
 cd into the drafting-canvas folder
@@ -23,17 +23,17 @@ cd drafting-canvas
 Install dev dependencies
 
 ```console
-npm install
+deno install
 ```
 
 Run the node web server
 
 ```console
-npm run dev
+deno task dev
 ```
 
 Open on localhost  
-[localhost:3001](http://localhost:3001/)
+[localhost:3000](http://localhost:3000/)
 
 ## Technology Stack
 
@@ -49,14 +49,6 @@ Open on localhost
 -   [redux-scuttlebutt](https://github.com/grrowl/redux-scuttlebutt) modified
 -   [scuttlebutt](https://github.com/dominictarr/scuttlebutt)
 -   [Primus](https://github.com/primus/primus)
-
-### Hosting:
-
--   CDN: [AWS Amplify](https://aws.amazon.com/amplify/)
--   Domain: [AWS Route 53](https://aws.amazon.com/route53/)
--   Sockets: [AWS EC2](https://aws.amazon.com/ec2/) - In Progress
--   Storage: [AWS DynamodB](https://aws.amazon.com/dynamodb/) - In Progress
--   Image Storage: [AWS S3](https://aws.amazon.com/s3/) - In Progress
 
 ### Features:
 
