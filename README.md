@@ -1,36 +1,89 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+![## Drafting Canvas](https://raw.githubusercontent.com/DavidIreland1/drafting-canvas/main/public/images/drafting-canvas.svg)
 
-## Getting Started
+Drafting Canvas is a free real time collaborative design tool created as open source project
 
-First, run the development server:
+Try it out [draftingcanvas.com](https://www.draftingcanvas.com/)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Development
+
+### Development Environment Setup
+
+Clone the repo
+
+```console
+git clone https://github.com/DavidIreland1/drafting-canvas.git
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+cd into the drafting-canvas folder
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```console
+cd drafting-canvas
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Install dev dependencies
 
-## Learn More
+```console
+npm install
+```
 
-To learn more about Next.js, take a look at the following resources:
+Run the node web server
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```console
+npm run dev
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Open on localhost  
+[localhost:3001](http://localhost:3001/)
 
-## Deploy on Vercel
+## Technology Stack
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### UI created with:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+-   [NextJS](https://nextjs.org/)
+-   [React](https://reactjs.org/)
+-   [Redux](https://redux.js.org/)
+-   [Redux Toolkit](https://redux-toolkit.js.org/)
+
+### Real time state sync between peer users with:
+
+-   [redux-scuttlebutt](https://github.com/grrowl/redux-scuttlebutt) modified
+-   [scuttlebutt](https://github.com/dominictarr/scuttlebutt)
+-   [Primus](https://github.com/primus/primus)
+
+### Hosting:
+
+-   CDN: [AWS Amplify](https://aws.amazon.com/amplify/)
+-   Domain: [AWS Route 53](https://aws.amazon.com/route53/)
+-   Sockets: [AWS EC2](https://aws.amazon.com/ec2/) - In Progress
+-   Storage: [AWS DynamodB](https://aws.amazon.com/dynamodb/) - In Progress
+-   Image Storage: [AWS S3](https://aws.amazon.com/s3/) - In Progress
+
+### Features:
+
+-   [x] Real Time Collaboration
+-   [x] Shareable Links
+-   [x] Users on document
+-   [x] HSBA color picker
+-   [x] Rectangle shape
+-   [x] Ellipse shape
+-   [x] Shadow effects
+-   [x] Sticky points
+-   [x] Drag and drop tabs
+-   [x] Structure panel
+-   [x] Groups
+-   [x] Solid fill
+-   [x] Strokes
+-   [x] Lockable elements
+-   [x] Hidden elements
+-   [x] Shadow effects
+-   [x] Text
+-   [x] Google Fonts
+-   [x] Scroll bars
+
+## Features Progress
+
+[Trello](https://trello.com/invite/b/tAtFUG1o/837dc2a7dbb80ef8bd9c59add09e007f/drafting-canvas)
+
+Contributions and feature suggestions very welcome!
+
+Created by David Ireland
